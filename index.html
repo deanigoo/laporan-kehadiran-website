@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <title>PT Andalan Setia Sukses</title>
+    
+    <!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <section id="sidebar">
+        <a href="#" class="brand"><i class='bx bxs-smile icon'></i> PT Andalan Sukses</a>
+        <ul class="side-menu">
+            <li><a href="#" class="active"><i class='bx bxs-dashboard icon'></i> Dashboard</a></li>
+            <li class="divider">Main</li>
+            <li>
+                <a href="#"><i class='bx bxs-report icon'></i> Laporan Kehadiran <i class='bx bx-chevron-right icon-right'></i></a>
+                <ul class="side-dropdown">
+                    <li><a href="rekap-harian-detail.html">Rekap Harian Detail</a></li>
+                    <li><a href="rekap-harian-ringkas.html">Rekap Harian</a></li>
+                    <li><a href="#">Laporan Kustom</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#"><i class='bx bxs-data icon'></i> Kelola Data<i class='bx bx-chevron-right icon-right'></i></a>
+                <ul class="side-dropdown">
+                    <li><a href="#">Data Karyawan</a></li>
+                    <li><a href="#">Data Kehadiran</a></li>
+                </ul>
+            </li>
+            <li><a href="#"><i class='bx bxs-dashboard icon'></i> Akun</a></li>
+        </ul>
+    </section>
+    <!-- SIDEBAR -->
+
+    <!-- NAVBAR-->
+    <section id="content">
+        <!-- NAVBAR -->
+        <nav>
+            <i class='bx bx-menu toggle-sidebar'></i> 
+            <form action="#">
+                <div class="form-group">
+                    <input type="text" placeholder="Search...">
+                    <i class='bx bx-search icon'></i>
+                </div>
+            </form>
+            <a href="#" class="nav-link">
+                <i class='bx bxs-bell icon'></i>
+                <span class="badge">5</span>
+            </a>
+            <a href="#" class="nav-link">
+                <i class='bx bxs-message-square-dots icon'></i>
+                <span class="badge">8</span>
+            </a>
+            <span class="divider"></span>
+            <div class="profile">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NHx8cGVvcGxlfGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="">
+                <ul class="profile-link">
+                    <li><a href="#"><i class='bx bxs-user-circle icon'></i> Profile</a></li>
+                    <li><a href="#"><i class='bx bxs-cog'></i> Settings</a></li>
+                    <li><a href="#"><i class='bx bxs-log-out-circle'></i> Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- NAVBAR-->
+
+        <main>
+            <h1 class="title">Dashboard</h1>
+            <ul class="breadcrumbs">
+                <li><a href="#">Home</a></li>
+                <li class="divider">/</li>
+                <li><a href="#" class="active">Dashboard</a></li>
+            </ul>
+
+            <!-- Filter Periode -->
+            <div class="filter">
+                <label for="startDate">Dari:</label>
+                <input type="text" id="startDate" class="date-picker" placeholder="Pilih tanggal awal">
+                <label for="endDate">Sampai:</label>
+                <input type="text" id="endDate" class="date-picker" placeholder="Pilih tanggal akhir">
+                <button id="applyFilter">Terapkan Filter</button>
+            </div>
+
+            <!-- Ringkasan Data -->
+            <div class="info-data">
+                <div class="card">
+                    <div class="head">
+                        <div>
+                            <h2>Jumlah Karyawan</h2>
+                            <p id="totalEmployees">40</p>
+                        </div>
+                        <i class="ri-account-circle-fill"></i>
+                    </div>     
+                </div>
+                <div class="card">
+                    <div class="head">
+                        <div>
+                            <h2>Kehadiran</h2>
+                            <p id="attendance">0 Karyawan</p>
+                        </div>
+                        <i class="ri-account-circle-fill"></i>
+                    </div>     
+                </div>
+                <div class="card">
+                    <div class="head">
+                        <div>
+                            <h2>Terlambat</h2>
+                            <p id="late">0 Karyawan</p>
+                        </div>
+                        <i class="ri-account-circle-fill"></i>
+                    </div>     
+                </div>
+                <div class="card">
+                    <div class="head">
+                        <div>
+                            <h2>Izin/Sakit</h2>
+                            <p id="annualLeave">0 Karyawan</p>
+                        </div>
+                        <i class='bx bx-power-off icon'></i>
+                    </div>     
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
